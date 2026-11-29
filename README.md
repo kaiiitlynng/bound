@@ -1,8 +1,12 @@
 # bound
 
-Bound is a referral tool for LGBTQ health centers. It ranks providers by whether queer women actually *received* cervical screening, not by whether a provider calls itself affirming.
+Built for Anthropic's **[Code with Claude Women in AI Hackathon](https://luma.com/nbo2dlnu)**.
 
-Built for Anthropic's **[Code with Claude Women in AI Hackathon]([https://luma.com/1gj6jag5?tk=2gRVDS](https://luma.com/nbo2dlnu))**.
+LGBTQ+ health centers refer clients out for care they don't provide in-house, and the main tool they have for choosing where to send someone is a list of providers who call themselves "LGBTQ-friendly." That label is self-reported, and nobody checks whether it holds up once a client is in the exam room.
+
+For queer women, the cost of that gap shows up in cervical cancer screening. Lesbian and bisexual women are screened less often than straight women, partly because some clinicians still tell them they don't need a Pap test if they don't have sex with men. That advice is wrong, and a provider can give it while still being warm, respectful and listed as affirming. A client can leave feeling well treated and still not get the screening she came for.
+
+Bound is a referral tool for LGBTQ+ health centers that closes that loop. Staff refer a client, follow up afterward with a short check-in, and log what happened. Providers are then ranked on whether clients actually *received* the care, not on how a provider describes itself. Centers get referrals they can stand behind, and outcome numbers they can show funders.
 
 ## Core Features
 
