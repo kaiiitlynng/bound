@@ -4,14 +4,6 @@ Bound is a referral tool for LGBTQ health centers. It ranks providers by whether
 
 Built for Anthropic's **[Code with Claude Women in AI Hackathon]([https://luma.com/1gj6jag5?tk=2gRVDS](https://luma.com/nbo2dlnu))**.
 
-## Run it
-
-```bash
-npm install
-echo "ANTHROPIC_API_KEY=sk-ant-..." > .env.local
-npm run dev        # http://localhost:3000
-```
-
 ## Core Features
 
 The app has three tabs:
