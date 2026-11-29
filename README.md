@@ -1,8 +1,8 @@
-# bound.
-
-**Affirming is a promise. We track whether it's kept.**
+# bound
 
 Bound is a referral tool for LGBTQ health centers. It ranks providers by whether queer women actually *received* cervical screening, not by whether a provider calls itself affirming.
+
+Built for Anthropic's **[Code with Claude Women in AI Hackathon]([https://luma.com/1gj6jag5?tk=2gRVDS](https://luma.com/nbo2dlnu))**.
 
 ## Run it
 
@@ -12,7 +12,7 @@ echo "ANTHROPIC_API_KEY=sk-ant-..." > .env.local
 npm run dev        # http://localhost:3000
 ```
 
-## Demo script (~2 min)
+## Core Features
 
 The app has three tabs:
 
@@ -20,15 +20,13 @@ The app has three tabs:
 - **New referral** is a step-by-step flow: the client's needs, then choosing a provider, then sending the referral and scheduling the follow-up.
 - **Providers** is the full provider database: details, scores, patterns and a notes timeline built from check-ins and staff notes.
 
-The demo:
+Sample workflow:
 
 1. **Workspace:** a referral to Rainbow Women's Wellness from a month ago is overdue for its check-in.
 2. **New referral:** answer the six questions by tapping options, or use "describe it in a sentence" and Claude fills the form. Providers appear only once all six are answered.
 3. Recommended providers are shown first. **Rainbow Women's Wellness** sits under "Not recommended": it's listed as affirming, but its care-completion rate is low.
 4. **Choose** a provider. Claude Sonnet writes the reason and a call script. You can email the referral to the client or the provider (it opens your email app), then **Log referral**, which sets the reminder.
 5. **Workspace:** on the Rainbow follow-up, click **Record reply**, then **Demo: Told no Pap**, then **Fill answers from reply**. Claude Haiku fills in the five questions; click **Save**. The care-completed score drops (shown in a banner), and the outcome is added to Rainbow's notes under **Providers**.
-
-**Reset demo** (top right) restores the seed data. State is saved in the browser's localStorage, so it survives a page refresh.
 
 ## How it works
 
